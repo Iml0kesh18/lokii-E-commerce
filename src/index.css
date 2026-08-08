@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Lokii Store - Hand-Crafted Artisan Design System */
+@layer base {
+  :root {
+    --lokii-dark: #121214;
+    --lokii-charcoal: #1a1a1e;
+    --lokii-gold: #c5a059;
+    --lokii-gold-hover: #d4af37;
+    --lokii-border: #2a2a30;
+    --lokii-muted: #8e8e93;
+  }
+
+  body {
+    background-color: #0c0c0e;
+    color: #f4f4f6;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom Hand-Crafted Artisan Classes */
+.lokii-card {
+  background: #161619;
+  border: 1px solid #26262c;
+  border-radius: 1rem;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lokii-card:hover {
+  border-color: #c5a059;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px -10px rgba(197, 160, 89, 0.15);
+}
+
+.lokii-gold-text {
+  background: linear-gradient(135deg, #f3e5ab 0%, #c5a059 50%, #997a38 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.lokii-gold-btn {
+  background: linear-gradient(135deg, #d4af37 0%, #c5a059 100%);
+  color: #121214;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.lokii-gold-btn:hover {
+  background: linear-gradient(135deg, #e5c158 0%, #d4af37 100%);
+  box-shadow: 0 0 20px rgba(197, 160, 89, 0.4);
+}
+
+.lokii-glass {
+  background: rgba(22, 22, 25, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #26262c;
+}
