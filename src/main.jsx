@@ -7,7 +7,7 @@ import { CartProvider } from './context/CartContext'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/lokii-E-commerce">
       <CartProvider>
         <App />
       </CartProvider>
