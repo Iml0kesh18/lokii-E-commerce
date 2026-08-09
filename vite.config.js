@@ -3,6 +3,6 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  base: '/LokiiStore/',
+  base: '/lokii-E-commerce/',
   plugins: [react(), tailwindcss()],
 })
