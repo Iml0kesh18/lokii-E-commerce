@@ -25,7 +25,7 @@ const Hero = () => {
       title: "Powerful",
       subtitle: "Laptop Collection",
       description: "Experience uncompromised performance. High-fidelity laptops for professionals and creators.",
-      image: "./src/assets/lokesh.png_remove.png",
+      image: "./lokesh.png_remove.png",
       buttonText: "Shop Collection",
       colorClass: "text-primary"
     },
